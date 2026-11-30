@@ -68,7 +68,7 @@
 ## ⏱️ Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-562%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-565%20hrs%2014%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.95%20million%20lines%20of%20code-blue?style=flat)
 
@@ -99,18 +99,18 @@ Sunday                   68 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-JavaScript               5 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   37.77 % 
-TypeScript               2 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
-Python                   1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Bash                     1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
-JSON                     53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
+JavaScript               5 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   32.35 % 
+Bash                     2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+TypeScript               2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
+Python                   1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+Markdown                 1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
 
 🔥 Editors: 
-VS Code                  14 hrs 9 mins       █████████████████████████   99.11 % 
-Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+VS Code                  16 hrs 33 mins      █████████████████████████   99.23 % 
+Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
 
 💻 Operating System: 
-Windows                  14 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  16 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -126,7 +126,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 07:54:02 AM MYT UTC
+ Last Updated on 30/11/2026 08:39:07 AM MYT UTC
 <!--END_SECTION:waka-->
 
 ## ☕ Support My Work
