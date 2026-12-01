@@ -57,11 +57,15 @@
 [![x404xx's GitHub achievements](https://gitshine.com/card/x404xx?theme=dark&layout=achievements)](https://gitshine.com/achievements/x404xx)
 [![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight&layout=repos)](https://gitshine.com/stats/x404xx)
 
+- --
+
 ## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/x404xx/x404xx/output/github-contribution-grid-snake.svg" alt="Animated contribution graph">
 </p>
+
+- --
 
 ## ⏱️ Weekly Development Breakdown
 
@@ -126,6 +130,8 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
  Last Updated on 01/12/2026 04:41:54 PM MYT UTC
 <!--END_SECTION:waka-->
+
+- --
 
 ## ☕ Support My Work
 
