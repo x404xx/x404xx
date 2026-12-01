@@ -55,6 +55,8 @@
 [![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight)](https://gitshine.com/stats/x404xx)
 [![x404xx's GitHub badges](https://gitshine.com/badges/x404xx)](https://gitshine.com/stats/x404xx#badges)
 [![x404xx's GitHub achievements](https://gitshine.com/card/x404xx?theme=dark&layout=achievements)](https://gitshine.com/achievements/x404xx)
+[![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight&layout=repos)](https://gitshine.com/stats/x404xx)
+
 
 ## 🐍 Contribution Snake
 
