@@ -99,18 +99,18 @@ Sunday                   68 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-JavaScript               5 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   32.35 % 
-Bash                     2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
-TypeScript               2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
-Python                   1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-Markdown                 1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+Bash                     2 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   27.96 % 
+JavaScript               1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
+Markdown                 1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Python                   1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
+TypeScript               1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 33 mins      █████████████████████████   99.23 % 
-Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+VS Code                  9 hrs 51 mins       █████████████████████████   98.72 % 
+Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 
 💻 Operating System: 
-Windows                  16 hrs 41 mins      █████████████████████████   100.00 % 
+Windows                  9 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -126,7 +126,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 08:39:07 AM MYT UTC
+ Last Updated on 01/12/2026 04:41:54 PM MYT UTC
 <!--END_SECTION:waka-->
 
 ## ☕ Support My Work
