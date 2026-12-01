@@ -53,7 +53,7 @@
 ## 📊 GitHub Overview
 
 [![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight)](https://gitshine.com/stats/x404xx)
-[![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight&layout=languages)](https://gitshine.com/stats/x404xx)
+[![x404xx's GitHub badges](https://gitshine.com/badges/x404xx)](https://gitshine.com/stats/x404xx#badges)
 
 ## 🐍 Contribution Snake
 
