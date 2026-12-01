@@ -52,12 +52,7 @@
 
 ## 📊 GitHub Overview
 
-<p align="center">
-  <a href="https://github.com/x404xx/github-stats">
-    <img width="400" src="https://raw.githubusercontent.com/x404xx/github-stats/master/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview statistics">
-    <img width="400" src="https://raw.githubusercontent.com/x404xx/github-stats/master/generated/languages.svg#gh-dark-mode-only" alt="Most-used languages">
-  </a>
-</p>
+[![x404xx's GitHub stats](https://gitshine.com/card/x404xx?theme=tokyonight)](https://gitshine.com/stats/x404xx)
 
 ## 🐍 Contribution Snake
 
