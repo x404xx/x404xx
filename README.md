@@ -70,28 +70,28 @@
 ## ⏱️ Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-565%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-565%20hrs%2057%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.95%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.08%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                218 commits         ███████████░░░░░░░░░░░░░░   42.08 % 
-🌆 Daytime                124 commits         ██████░░░░░░░░░░░░░░░░░░░   23.94 % 
-🌃 Evening                58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-🌙 Night                  118 commits         ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
+🌞 Morning                273 commits         ██████████░░░░░░░░░░░░░░░   39.11 % 
+🌆 Daytime                188 commits         ███████░░░░░░░░░░░░░░░░░░   26.93 % 
+🌃 Evening                88 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+🌙 Night                  149 commits         █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   61 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Tuesday                  114 commits         ██████░░░░░░░░░░░░░░░░░░░   22.01 % 
-Wednesday                50 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-Thursday                 68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
-Friday                   101 commits         █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
-Saturday                 56 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-Sunday                   68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+Monday                   61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
+Wednesday                127 commits         █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
+Thursday                 68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+Friday                   101 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+Saturday                 57 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
+Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
 ```
 
 
@@ -101,34 +101,34 @@ Sunday                   68 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Bash                     2 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   27.96 % 
-JavaScript               1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-Markdown                 1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
-Python                   1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
-TypeScript               1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+Bash                     2 hrs 47 mins       █████████░░░░░░░░░░░░░░░░   34.75 % 
+Python                   1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+TypeScript               1 hr 9 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+Markdown                 1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
+JavaScript               38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 51 mins       █████████████████████████   98.72 % 
-Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+VS Code                  7 hrs 54 mins       █████████████████████████   98.41 % 
+Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 
 💻 Operating System: 
-Windows                  9 hrs 59 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   56 repos            ███████████████████████░░   90.32 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
-Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
-PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Python                   56 repos            ██████████████████████░░░   88.89 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+Go                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+PHP                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 ```
 
 
 
 
- Last Updated on 01/12/2026 04:41:54 PM MYT UTC
+ Last Updated on 02/12/2026 11:17:19 PM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
