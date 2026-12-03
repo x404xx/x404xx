@@ -70,28 +70,28 @@
 ## ⏱️ Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-565%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-566%20hrs%204%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.08%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                273 commits         ██████████░░░░░░░░░░░░░░░   39.11 % 
-🌆 Daytime                188 commits         ███████░░░░░░░░░░░░░░░░░░   26.93 % 
-🌃 Evening                88 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
-🌙 Night                  149 commits         █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
+🌞 Morning                273 commits         ██████████░░░░░░░░░░░░░░░   38.78 % 
+🌆 Daytime                188 commits         ███████░░░░░░░░░░░░░░░░░░   26.70 % 
+🌃 Evening                91 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+🌙 Night                  152 commits         █████░░░░░░░░░░░░░░░░░░░░   21.59 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
-Wednesday                127 commits         █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
-Thursday                 68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
-Friday                   101 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-Saturday                 57 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
-Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
+Monday                   61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
+Wednesday                130 commits         █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+Thursday                 71 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Friday                   101 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+Saturday                 57 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
+Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
 ```
 
 
@@ -101,18 +101,18 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Bash                     2 hrs 47 mins       █████████░░░░░░░░░░░░░░░░   34.75 % 
-Python                   1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-TypeScript               1 hr 9 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-Markdown                 1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
-JavaScript               38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Bash                     2 hrs 9 mins        ████████████░░░░░░░░░░░░░   46.37 % 
+Markdown                 1 hr 6 mins         ██████░░░░░░░░░░░░░░░░░░░   23.96 % 
+JavaScript               31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+TypeScript               20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+YAML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 54 mins       █████████████████████████   98.41 % 
-Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+VS Code                  4 hrs 39 mins       █████████████████████████   99.89 % 
+Cursor                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Windows                  8 hrs 1 min         █████████████████████████   100.00 % 
+Windows                  4 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -128,7 +128,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 11:17:19 PM MYT UTC
+ Last Updated on 04/12/2026 03:52:05 AM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
