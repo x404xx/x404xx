@@ -77,21 +77,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                274 commits         ██████████░░░░░░░░░░░░░░░   38.21 % 
-🌆 Daytime                189 commits         ███████░░░░░░░░░░░░░░░░░░   26.36 % 
-🌃 Evening                102 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
-🌙 Night                  152 commits         █████░░░░░░░░░░░░░░░░░░░░   21.20 % 
+🌞 Morning                281 commits         █████████░░░░░░░░░░░░░░░░   37.97 % 
+🌆 Daytime                189 commits         ██████░░░░░░░░░░░░░░░░░░░   25.54 % 
+🌃 Evening                102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+🌙 Night                  168 commits         ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   61 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
-Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
-Wednesday                130 commits         █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
-Thursday                 71 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
-Friday                   113 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Saturday                 58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Monday                   84 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
+Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+Wednesday                130 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+Thursday                 71 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
+Friday                   113 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
+Saturday                 58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
 ```
 
 
@@ -101,18 +101,18 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   8 hrs 17 mins       ████████████████░░░░░░░░░   62.74 % 
-Bash                     2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-Markdown                 1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-Text                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Python                   8 hrs 17 mins       ███████████████████░░░░░░   76.67 % 
+Markdown                 57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+Bash                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Text                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 47 mins      ████████████████████████░   96.89 % 
-Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+VS Code                  10 hrs 23 mins      ████████████████████████░   96.20 % 
+Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
 
 💻 Operating System: 
-Windows                  13 hrs 12 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -128,7 +128,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 08:28:12 AM MYT UTC
+ Last Updated on 07/12/2026 08:32:09 AM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
