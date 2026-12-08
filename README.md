@@ -70,28 +70,28 @@
 ## ⏱️ Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-576%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-577%20hrs%2045%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.09%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.10%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                281 commits         █████████░░░░░░░░░░░░░░░░   37.97 % 
-🌆 Daytime                189 commits         ██████░░░░░░░░░░░░░░░░░░░   25.54 % 
-🌃 Evening                102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
-🌙 Night                  168 commits         ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
+🌞 Morning                282 commits         █████████░░░░░░░░░░░░░░░░   37.35 % 
+🌆 Daytime                203 commits         ███████░░░░░░░░░░░░░░░░░░   26.89 % 
+🌃 Evening                102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+🌙 Night                  168 commits         ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   84 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
-Wednesday                130 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-Thursday                 71 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
-Friday                   113 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
-Saturday                 58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
+Monday                   99 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+Tuesday                  144 commits         █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Wednesday                130 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+Thursday                 71 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Friday                   113 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+Saturday                 58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
+Sunday                   140 commits         █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
 ```
 
 
@@ -101,18 +101,18 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   8 hrs 17 mins       ███████████████████░░░░░░   76.67 % 
-Markdown                 57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
-Bash                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
-Text                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Python                   8 hrs 17 mins       █████████████████░░░░░░░░   66.29 % 
+Markdown                 1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+Bash                     1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+Text                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 23 mins      ████████████████████████░   96.20 % 
-Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+VS Code                  12 hrs 5 mins       ████████████████████████░   96.71 % 
+Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
 
 💻 Operating System: 
-Windows                  10 hrs 48 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 30 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -128,7 +128,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 08:32:09 AM MYT UTC
+ Last Updated on 08/12/2026 02:13:43 PM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
