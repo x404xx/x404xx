@@ -70,7 +70,7 @@
 ## ⏱️ Weekly Development Breakdown
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-579%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-582%20hrs%2042%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.13%20million%20lines%20of%20code-blue?style=flat)
 
@@ -101,18 +101,18 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   10 hrs 8 mins       ███████████████████░░░░░░   74.73 % 
-Markdown                 1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Bash                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-Text                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-TOML                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+Python                   13 hrs 8 mins       ████████████████████░░░░░   78.95 % 
+Markdown                 1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+Bash                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+Text                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+TOML                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 9 mins       ████████████████████████░   96.97 % 
-Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+VS Code                  16 hrs 13 mins      ████████████████████████░   97.53 % 
+Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 💻 Operating System: 
-Windows                  13 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  16 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -128,7 +128,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 03:52:01 PM MYT UTC
+ Last Updated on 11/12/2026 05:23:07 PM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
