@@ -101,18 +101,17 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   11 hrs 33 mins      █████████████████████░░░░   84.09 % 
-Bash                     51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-Markdown                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-Text                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
-TOML                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Python                   4 hrs 50 mins       ██████████████████░░░░░░░   72.82 % 
+Bash                     50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+Markdown                 42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 20 mins      ████████████████████████░   97.01 % 
-Copilot CLI              24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+VS Code                  6 hrs 39 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  13 hrs 44 mins      █████████████████████████   100.00 % 
+Windows                  6 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -128,7 +127,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 05:52:58 PM MYT UTC
+ Last Updated on 13/12/2026 03:42:33 PM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
