@@ -101,15 +101,13 @@ Sunday                   140 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kuala_Lumpur
 
 💬 Programming Languages: 
-Python                   2 hrs 59 mins       ████████████████████████░   97.64 % 
-PHP                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  3 hrs 3 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  3 hrs 3 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -125,7 +123,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 08:31:45 AM MYT UTC
+ Last Updated on 18/12/2026 06:24:15 AM MYT UTC
 <!--END_SECTION:waka-->
 
 - --
